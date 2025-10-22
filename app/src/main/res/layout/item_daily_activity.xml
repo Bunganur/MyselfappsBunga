@@ -1,40 +1,73 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:padding="12dp"
-    android:background="@drawable/rounded_background"
-    android:layout_marginBottom="12dp">
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    android:clickable="true"
+    android:foreground="?attr/selectableItemBackground">
 
-    <ImageView
-        android:id="@+id/imgActivity"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:src="@drawable/icon_book"
-        android:scaleType="centerCrop"
-        android:layout_marginEnd="12dp" />
-
-    <LinearLayout
-        android:layout_width="0dp"
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:layout_weight="1">
+        android:padding="16dp"
+        android:background="#FFFFFF"> <ImageView
+        android:id="@+id/imgActivity"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/foto_bangun"
+        android:scaleType="centerCrop"
+        android:background="@drawable/rounded_background"
+        android:backgroundTint="#80CBC4" android:padding="8dp"
+        android:contentDescription="Activity Photo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
 
         <TextView
-            android:id="@+id/txtActivityName"
-            android:layout_width="wrap_content"
+            android:id="@+id/txtTitleActivity"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="Membaca Buku"
-            android:textColor="@color/deep_red"
+            android:layout_marginStart="16dp"
+            android:text="Nama Aktivitas"
+            android:textColor="#212121"
             android:textSize="16sp"
-            android:textStyle="bold" />
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/imgActivity"
+            app:layout_constraintTop_toTopOf="@id/imgActivity"
+            app:layout_constraintBottom_toTopOf="@id/txtActivityDetail"
+            app:layout_constraintEnd_toStartOf="@id/txtTimeActivity"
+            app:layout_constraintVertical_chainStyle="packed"
+            />
 
         <TextView
-            android:id="@+id/txtActivityTime"
+            android:id="@+id/txtActivityDetail"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Rutinitas Pagi"
+            android:textColor="#616161"
+            android:textSize="12sp"
+            app:layout_constraintStart_toEndOf="@id/imgActivity"
+            app:layout_constraintTop_toBottomOf="@id/txtTitleActivity"
+            app:layout_constraintBottom_toBottomOf="@id/imgActivity"
+            app:layout_constraintEnd_toStartOf="@id/txtTimeActivity"
+            />
+
+        <TextView
+            android:id="@+id/txtTimeActivity"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="06.00 - 07.00"
-            android:textColor="@color/deep_red"
-            android:textSize="14sp" />
-    </LinearLayout>
-</LinearLayout>
+            android:text="00:00 AM"
+            android:textColor="#009688" android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myselfappsnaufal"
+    namespace = "com.example.myselfappsbunga"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.myselfappsnaufal"
+        applicationId = "com.example.myselfappsbunga"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -46,6 +46,8 @@ dependencies {
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
+    implementation("androidx.cardview:cardview:1.0.0")
+    implementation("androidx.viewpager2:viewpager2:1.0.0")
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

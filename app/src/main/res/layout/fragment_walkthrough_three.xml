@@ -2,18 +2,56 @@
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    tools:context=".WalkthroughFragmentThree"
+    android:padding="32dp">
 
-    <TextView
-        android:id="@+id/tv_walkthrough1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Sudah siap untuk menjelajah?"
-        android:textSize="24sp"
-        android:textStyle="bold"
+    <LinearLayout
+        android:id="@+id/contentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:gravity="center"
         app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnMulai"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:id="@+id/txtTitleThree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Siap Memulai Aplikasi?"
+            android:textColor="#212121"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/txtDescriptionThree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tekan tombol di bawah ini untuk masuk ke halaman utama aplikasi."
+            android:textColor="#424242"
+            android:textSize="16sp"
+            android:gravity="center"
+            />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnMulai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mulai Aplikasi"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#009688"
+        android:paddingVertical="12dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
